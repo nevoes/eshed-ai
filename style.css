@@ -529,3 +529,6 @@ main:focus{outline:none}
 .band .eyebrow,.menu .panel a[aria-current="page"]{color:#5EE0B5}
 .orgs.o3{grid-template-columns:repeat(3,minmax(0,1fr))}
 @media (max-width:760px){.orgs.o3{grid-template-columns:1fr}}
+
+.gefen{margin:-6px 0 14px;font-size:.92rem;color:inherit;opacity:.92}
+.gefen b{font-size:1.05em;letter-spacing:.02em}
