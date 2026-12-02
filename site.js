@@ -82,3 +82,19 @@
     dd.addEventListener('keydown',function(e){if(e.key==='Escape'){set(0);b.focus();dd.classList.add('closed')}});
   });
 })();
+/* testimonial carousel (whatsapp bubbles) */
+(function(){
+  document.querySelectorAll('.wa-carousel').forEach(function(box){
+    var track=box.querySelector('.wa-track'),slides=track.querySelectorAll('.wa-msg'),dots=box.querySelector('.wa-dots');
+    slides.forEach(function(){dots.appendChild(document.createElement('i'))});
+    function atEnd(){return Math.abs(track.scrollLeft)+track.clientWidth>=track.scrollWidth-4}
+    function cur(){var r=track.getBoundingClientRect(),b=0,bd=1e9;slides.forEach(function(s,i){var d=Math.abs(s.getBoundingClientRect().right-r.right);if(d<bd){bd=d;b=i}});return b}
+    function paint(){var c=atEnd()?slides.length-1:cur();[].forEach.call(dots.children,function(d,i){d.className=i===c?'on':''})}
+    function go(i){i=Math.max(0,Math.min(slides.length-1,i));slides[i].scrollIntoView({behavior:'smooth',inline:'start',block:'nearest'})}
+    box.querySelector('.wa-next').addEventListener('click',function(){go(cur()+1)});
+    box.querySelector('.wa-prev').addEventListener('click',function(){go(cur()-1)});
+    track.addEventListener('scroll',function(){requestAnimationFrame(paint)});
+    track.addEventListener('keydown',function(e){if(e.key==='ArrowLeft'){e.preventDefault();go(cur()+1)}if(e.key==='ArrowRight'){e.preventDefault();go(cur()-1)}});
+    paint();
+  });
+})();

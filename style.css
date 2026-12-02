@@ -532,3 +532,25 @@ main:focus{outline:none}
 
 .gefen{margin:-6px 0 14px;font-size:.92rem;color:inherit;opacity:.92}
 .gefen b{font-size:1.05em;letter-spacing:.02em}
+
+/* ===== המלצות בעיצוב בועות וואטסאפ ===== */
+.wa-chat{background:#EFEAE2;background-image:radial-gradient(rgba(0,0,0,.04) 1px,transparent 1px);background-size:18px 18px;border-radius:16px;padding:22px 16px 12px}
+.wa-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 16px;align-items:start}
+@media (max-width:760px){.wa-grid{grid-template-columns:1fr}}
+.wa-msg{margin:0;display:flex;flex-direction:column;align-items:flex-start;padding-inline-start:8px}
+.wa-bubble{position:relative;background:#fff;color:#111B21;border-radius:12px;border-start-start-radius:2px;padding:8px 12px 10px;max-width:100%;box-shadow:0 1px .5px rgba(11,20,26,.13)}
+.wa-bubble::before{content:"";position:absolute;top:0;inset-inline-start:-8px;border-top:10px solid #fff;border-inline-start:8px solid transparent}
+.wa-name{display:block;font-size:.88rem;font-weight:700;color:#0F7F6E;margin-bottom:2px}
+.wa-bubble blockquote{margin:0;font-size:1.02rem;line-height:1.6}
+.wa-react{margin:-6px 0 0;margin-inline-start:12px;background:#fff;border-radius:999px;padding:1px 8px;font-size:.92rem;box-shadow:0 1px 2px rgba(11,20,26,.18);position:relative;z-index:1;line-height:1.6}
+.wa-react .n{color:#667781;font-size:.82rem;margin-inline-start:2px}
+.wa-source{color:#667781;font-size:.85rem;text-align:center;margin:10px 0 2px}
+.wa-track{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:2px 4px 10px;scrollbar-width:none}
+.wa-track::-webkit-scrollbar{display:none}
+.wa-track .wa-msg{flex:0 0 84%;scroll-snap-align:start}
+@media (min-width:700px){.wa-track .wa-msg{flex-basis:47%}}
+.wa-ctrl{display:flex;justify-content:center;align-items:center;gap:14px;margin-top:4px}
+.wa-ctrl button{width:36px;height:36px;border-radius:50%;border:0;background:#fff;color:#0F7F6E;font-size:1.25rem;line-height:1;cursor:pointer;box-shadow:0 1px 3px rgba(0,0,0,.15)}
+.wa-dots{display:flex;gap:6px}
+.wa-dots i{width:7px;height:7px;border-radius:50%;background:#C9C3BA}
+.wa-dots i.on{background:#0F7F6E}
