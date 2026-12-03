@@ -37,16 +37,16 @@
       var msg='פנייה מהאתר ('+f.dataset.topic+')\nשם: '+g('name')+'\nטלפון: '+g('phone')+(g('org')?'\nמוסד: '+g('org'):'')+(g('msg')?'\n'+g('msg'):'');
       wa.href='https://wa.me/972529456936?text='+encodeURIComponent('היי אשד, '+msg);
       btn.disabled=true; out.textContent='שולח...';
-      /* Google Form "פניות מאתר ה-AI" (owner: maslul.derech) — email notification on each response */
+      /* Google Form "פניות מאתר ה-AI" (owner: maslul.derech, script mails nevoes) — email notification on each response */
       var body=new URLSearchParams();
-      body.append('entry.1224526421',f.dataset.topic||'');
-      body.append('entry.1967252604',g('name'));
-      body.append('entry.2072062569',g('phone'));
-      body.append('entry.1534617849',g('org'));
-      body.append('entry.181381864',g('msg'));
+      body.append('entry.390596289',f.dataset.topic||'');
+      body.append('entry.1251099859',g('name'));
+      body.append('entry.574025698',g('phone'));
+      body.append('entry.606136734',g('org'));
+      body.append('entry.1774713971',g('msg'));
       var fail=function(){out.textContent='השליחה לא הצליחה. אפשר לשלוח את אותה הודעה בווטסאפ:';wa.hidden=false;btn.disabled=false};
       var done=false, timer=setTimeout(function(){if(!done){done=true;fail()}},12000);
-      fetch('https://docs.google.com/forms/d/e/1FAIpQLSd_6j9yLfPdWfXSmuoWBw5aSr8tl1i-iheyW8SKLxgMNyV6gQ/formResponse',{method:'POST',mode:'no-cors',body:body})
+      fetch('https://docs.google.com/forms/d/e/1FAIpQLSeFIzYLjCn2KDxSNT7fE2n4oFdZM0WvU4FW6P3K4SeDOuELpg/formResponse',{method:'POST',mode:'no-cors',body:body})
       .then(function(){if(done)return;done=true;clearTimeout(timer);f.reset();out.textContent='תודה! הפנייה נשלחה, ואחזור אליך בהקדם.';wa.hidden=true;btn.disabled=false})
       .catch(function(){if(done)return;done=true;clearTimeout(timer);fail()});
     });
