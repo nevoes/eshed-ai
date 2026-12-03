@@ -73,6 +73,7 @@
 .form-wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,56px);align-items:start}
 .form-wrap .txt{display:grid;gap:14px}
 .form-wrap .txt>p{color:var(--muted)}
+@media (max-width:640px){.about{grid-template-columns:1fr;justify-items:center}.about .txt{justify-items:start}}
 .fine{font-size:.82rem;color:var(--muted)}
 @media (max-width:820px){.form-wrap{grid-template-columns:1fr}}
 </style>
@@ -91,7 +92,7 @@
   <p class="eyebrow"><span class="blaze" aria-hidden="true"><i></i><i></i><i></i></span>הרצאה חווייתית · לארגונים וחברות</p>
   <h1>מהדורת החדשות <em>2050</em></h1>
   <p class="lead">הרצאה אינטראקטיבית ומהנה, עם תובנות לאן מהפכת ה-AI לוקחת אותנו. בנימה הומוריסטית עוסקים בשאלות שעוד יהפכו לשנויות במחלוקת, והקהל מכריע בהן מהטלפון. 75 דקות על העבודה, הקריירה וההחלטות שלנו בעוד דור, והתוצאות עולות על המסך מיד.</p>
-  <div class="who"><img src="eshed.jpg" alt="אשד נבו" width="56" height="56" fetchpriority="low"><span><b>אשד נבו, M.A.</b><small>מרצה ומלווה ארגונים בהטמעת AI</small></span></div>
+  <div class="who"><span><b>אשד נבו, M.A.</b><small>מרצה ומלווה ארגונים בהטמעת AI</small></span></div>
   <div class="actions"><a class="btn btn-wa" href="https://wa.me/972529456936?text=%D7%94%D7%99%D7%99%20%D7%90%D7%A9%D7%93%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A9%D7%9E%D7%95%D7%A2%20%D7%A2%D7%9C%20%D7%94%D7%94%D7%A8%D7%A6%D7%90%D7%94%20%22%D7%9E%D7%94%D7%93%D7%95%D7%A8%D7%AA%20%D7%94%D7%97%D7%93%D7%A9%D7%95%D7%AA%202050%22" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>לתיאום הרצאה בווטסאפ</a><a class="btn btn-ghost" href="#form">להשארת פרטים</a></div>
 </div></section>
 
@@ -159,7 +160,16 @@
   </ul>
 </div></section>
 
-<section class="alt"><div class="wrap" style="display:grid;gap:clamp(16px,3vw,24px);max-width:820px">
+<section class="alt"><div class="wrap about">
+  <div class="portrait"><img src="eshed.jpg" alt="אשד נבו" width="230" height="230" loading="lazy"></div>
+  <div class="txt">
+    <div class="sec-head" style="margin:0"><p class="eyebrow"><span class="blaze" aria-hidden="true"><i></i><i></i><i></i></span>מי אני</p><h2>אשד נבו, M.A.</h2></div>
+    <p>מרצה ומלווה ארגונים בהטמעת AI. אני מנחה השתלמויות בינה מלאכותית לצוותים ולעובדי רשויות, ומלווה מנהלים ובעלי מקצוע שמכניסים AI לעבודה השוטפת. מאות משתתפים כבר עשו איתי את הצעד הראשון.</p>
+    <p>שנים של עמידה מול קהל, באולם ובשטח, לימדו אותי שהדרך הכי טובה להבין טכנולוגיה היא לחוות אותה. זה בדיוק מה שקורה בהרצאה.</p>
+  </div>
+</div></section>
+
+<section><div class="wrap" style="display:grid;gap:clamp(16px,3vw,24px);max-width:820px">
   <div class="sec-head" style="margin:0"><p class="eyebrow"><span class="blaze" aria-hidden="true"><i></i><i></i><i></i></span>שאלות נפוצות</p><h2>לפני שמזמינים</h2></div>
   <div class="faq">
     <details><summary>צריך ידע קודם ב-AI?</summary><p>לא. ההרצאה בנויה לכל קהל, גם למי שמעולם לא השתמש בכלי AI, ומעניינת גם את מי שכבר משתמש.</p></details>
@@ -171,7 +181,7 @@
   </div>
 </div></section>
 
-<section id="form"><div class="wrap form-wrap">
+<section class="alt" id="form"><div class="wrap form-wrap">
   <div class="txt">
     <div class="sec-head" style="margin:0"><p class="eyebrow"><span class="blaze" aria-hidden="true"><i></i><i></i><i></i></span>יצירת קשר</p><h2>נביא את 2050 לאירוע שלכם?</h2></div>
     <p>ספרו לי על הקבוצה ועל האירוע, ואחזור אליכם עם הצעה מותאמת.</p>
