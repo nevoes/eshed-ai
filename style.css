@@ -554,3 +554,11 @@ main:focus{outline:none}
 .wa-dots{display:flex;gap:6px}
 .wa-dots i{width:7px;height:7px;border-radius:50%;background:#C9C3BA}
 .wa-dots i.on{background:#0F7F6E}
+
+.gefen-box{width:fit-content;max-width:100%;justify-self:start;margin:6px 0 10px;padding:16px 22px;border-radius:14px;background:#0A7A57;color:#fff;box-shadow:0 12px 28px -12px rgba(0,0,0,.55)}
+.gefen-box p{margin:0;color:#fff;font-size:1.02rem;line-height:1.5}
+.gefen-box .big{font-family:var(--display);font-weight:700;font-size:clamp(1.35rem,3vw,1.9rem);line-height:1.35}
+.gefen-box .num{margin-top:6px;font-size:1.15rem;font-weight:600}
+.gefen-box .num b{font-size:1.45em;letter-spacing:.03em}
+.gefen-box .num span{display:inline-block;margin-inline-start:8px;padding:1px 12px;border-radius:99px;background:#fff;color:#0A5C43;font-size:.95rem;font-weight:700}
+.mitz-box{width:fit-content;max-width:100%;justify-self:start;margin:0 0 12px;padding:10px 22px;border-radius:14px;background:#fff;color:#0A5C43;font-size:1.1rem;font-weight:700;box-shadow:0 12px 28px -14px rgba(0,0,0,.5)}
