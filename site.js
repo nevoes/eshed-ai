@@ -70,7 +70,7 @@
   },{rootMargin:'0px 0px -8% 0px',threshold:.08});
   els.forEach(function(el){
     var r=el.getBoundingClientRect();
-    if(r.top>vh*0.9){
+    if(r.top>=vh){
       var sib=el.parentElement?[].indexOf.call(el.parentElement.children,el):0;
       el.style.setProperty('--d',Math.min(sib,6)*70+'ms');
       el.classList.add('pre');io.observe(el);
