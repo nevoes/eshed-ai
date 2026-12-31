@@ -1,33 +1,33 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
-  <url><loc>https://nevoes.github.io/eshed-ai/</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://nevoes.github.io/eshed-ai/workshop.html</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://nevoes.github.io/eshed-ai/course.html</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://nevoes.github.io/eshed-ai/tav-teken.html</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://nevoes.github.io/eshed-ai/tour-guides.html</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://nevoes.github.io/eshed-ai/tech-hours.html</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://nevoes.github.io/eshed-ai/private.html</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://nevoes.github.io/eshed-ai/edition-2050.html</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://nevoes.github.io/eshed-ai/business-ai.html</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://nevoes.github.io/eshed-ai/social.html</loc><lastmod>2026-12-31</lastmod>
-    <video:video><video:thumbnail_loc>https://nevoes.github.io/eshed-ai/video/reel-sarit.jpg</video:thumbnail_loc><video:title>ריל: שרית, עציצי בטון וסדנאות</video:title><video:description>ריל לדוגמה לעסק קטן: עציצי בטון וסדנאות של שרית.</video:description><video:content_loc>https://nevoes.github.io/eshed-ai/video/reel-sarit.mp4</video:content_loc><video:duration>26</video:duration><video:publication_date>2026-12-31</video:publication_date></video:video>
-    <video:video><video:thumbnail_loc>https://nevoes.github.io/eshed-ai/video/reel-nepal.jpg</video:thumbnail_loc><video:title>ריל: מסע אל הלב של נפאל</video:title><video:description>ריל לדוגמה: טיול לנפאל, הימלאיה, קטמנדו, פוקהרה וצ׳יטוואן.</video:description><video:content_loc>https://nevoes.github.io/eshed-ai/video/reel-nepal.mp4</video:content_loc><video:duration>26</video:duration><video:publication_date>2026-12-31</video:publication_date></video:video></url>
-  <url><loc>https://nevoes.github.io/eshed-ai/guides.html</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://nevoes.github.io/eshed-ai/prompts.html</loc><lastmod>2026-12-31</lastmod>
-    <video:video><video:thumbnail_loc>https://nevoes.github.io/eshed-ai/video/prompt.jpg</video:thumbnail_loc><video:title>הנדסת פרומפטים: איך מדברים עם הרובוט</video:title><video:description>חמש שאלות שהופכות בקשה חלשה לבקשה טובה, בכל כלי AI.</video:description><video:content_loc>https://nevoes.github.io/eshed-ai/video/prompt.mp4</video:content_loc><video:duration>107</video:duration><video:publication_date>2026-12-29</video:publication_date></video:video></url>
-  <url><loc>https://nevoes.github.io/eshed-ai/notebook.html</loc><lastmod>2026-12-31</lastmod>
-    <video:video><video:thumbnail_loc>https://nevoes.github.io/eshed-ai/video/notebook-1.jpg</video:thumbnail_loc><video:title>נוטבוק, שיעור 1: מה זה נוטבוק ואיך מתחילים</video:title><video:description>מה זה Gemini Notebook (לשעבר NotebookLM), איך פותחים מחברת, מוסיפים מקורות ושואלים על החומר.</video:description><video:content_loc>https://nevoes.github.io/eshed-ai/video/notebook-1.mp4</video:content_loc><video:duration>130</video:duration><video:publication_date>2026-12-29</video:publication_date></video:video>
-    <video:video><video:thumbnail_loc>https://nevoes.github.io/eshed-ai/video/notebook-2.jpg</video:thumbnail_loc><video:title>נוטבוק, שיעור 2: אינפוגרפיקה ומפת חשיבה</video:title><video:description>איך מכינים בנוטבוק אינפוגרפיקה ומפת חשיבה מתוך המקורות שלכם.</video:description><video:content_loc>https://nevoes.github.io/eshed-ai/video/notebook-2.mp4</video:content_loc><video:duration>86</video:duration><video:publication_date>2026-12-29</video:publication_date></video:video>
-    <video:video><video:thumbnail_loc>https://nevoes.github.io/eshed-ai/video/notebook-3.jpg</video:thumbnail_loc><video:title>נוטבוק, שיעור 3: כרטיסיות, מצגת ופודקאסט</video:title><video:description>איך מכינים בנוטבוק כרטיסיות למידה, מצגת ופודקאסט.</video:description><video:content_loc>https://nevoes.github.io/eshed-ai/video/notebook-3.mp4</video:content_loc><video:duration>85</video:duration><video:publication_date>2026-12-29</video:publication_date></video:video>
-    <video:video><video:thumbnail_loc>https://nevoes.github.io/eshed-ai/video/notebook-4.jpg</video:thumbnail_loc><video:title>נוטבוק, שיעור 4: משתפים ומתאימים לקהל שלכם</video:title><video:description>איך משתפים מחברת, משנים שפה ומתאימים את נוטבוק לקהל שלכם.</video:description><video:content_loc>https://nevoes.github.io/eshed-ai/video/notebook-4.mp4</video:content_loc><video:duration>80</video:duration><video:publication_date>2026-12-29</video:publication_date></video:video></url>
-  <url><loc>https://nevoes.github.io/eshed-ai/gems.html</loc><lastmod>2026-12-31</lastmod>
-    <video:video><video:thumbnail_loc>https://nevoes.github.io/eshed-ai/video/skill.jpg</video:thumbnail_loc><video:title>סקיל ראשון בג&#x27;מיני</video:title><video:description>איך בונים סקיל בג&#x27;מיני למשימה שחוזרת על עצמה: כותבים פעם אחת, משתמשים תמיד.</video:description><video:content_loc>https://nevoes.github.io/eshed-ai/video/skill.mp4</video:content_loc><video:duration>89</video:duration><video:publication_date>2026-12-29</video:publication_date></video:video></url>
-  <url><loc>https://nevoes.github.io/eshed-ai/wordwall.html</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://nevoes.github.io/eshed-ai/padlet.html</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://nevoes.github.io/eshed-ai/canva.html</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://nevoes.github.io/eshed-ai/shortcut.html</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://nevoes.github.io/eshed-ai/about.html</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://nevoes.github.io/eshed-ai/contact.html</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://nevoes.github.io/eshed-ai/accessibility.html</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://nevoes.github.io/eshed-ai/privacy-policy.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://eshed-ai.co.il/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://eshed-ai.co.il/workshop.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://eshed-ai.co.il/course.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://eshed-ai.co.il/tav-teken.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://eshed-ai.co.il/tour-guides.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://eshed-ai.co.il/tech-hours.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://eshed-ai.co.il/private.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://eshed-ai.co.il/edition-2050.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://eshed-ai.co.il/business-ai.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://eshed-ai.co.il/social.html</loc><lastmod>2026-12-31</lastmod>
+    <video:video><video:thumbnail_loc>https://eshed-ai.co.il/video/reel-sarit.jpg</video:thumbnail_loc><video:title>ריל: שרית, עציצי בטון וסדנאות</video:title><video:description>ריל לדוגמה לעסק קטן: עציצי בטון וסדנאות של שרית.</video:description><video:content_loc>https://eshed-ai.co.il/video/reel-sarit.mp4</video:content_loc><video:duration>26</video:duration><video:publication_date>2026-12-31</video:publication_date></video:video>
+    <video:video><video:thumbnail_loc>https://eshed-ai.co.il/video/reel-nepal.jpg</video:thumbnail_loc><video:title>ריל: מסע אל הלב של נפאל</video:title><video:description>ריל לדוגמה: טיול לנפאל, הימלאיה, קטמנדו, פוקהרה וצ׳יטוואן.</video:description><video:content_loc>https://eshed-ai.co.il/video/reel-nepal.mp4</video:content_loc><video:duration>26</video:duration><video:publication_date>2026-12-31</video:publication_date></video:video></url>
+  <url><loc>https://eshed-ai.co.il/guides.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://eshed-ai.co.il/prompts.html</loc><lastmod>2026-12-31</lastmod>
+    <video:video><video:thumbnail_loc>https://eshed-ai.co.il/video/prompt.jpg</video:thumbnail_loc><video:title>הנדסת פרומפטים: איך מדברים עם הרובוט</video:title><video:description>חמש שאלות שהופכות בקשה חלשה לבקשה טובה, בכל כלי AI.</video:description><video:content_loc>https://eshed-ai.co.il/video/prompt.mp4</video:content_loc><video:duration>107</video:duration><video:publication_date>2026-12-29</video:publication_date></video:video></url>
+  <url><loc>https://eshed-ai.co.il/notebook.html</loc><lastmod>2026-12-31</lastmod>
+    <video:video><video:thumbnail_loc>https://eshed-ai.co.il/video/notebook-1.jpg</video:thumbnail_loc><video:title>נוטבוק, שיעור 1: מה זה נוטבוק ואיך מתחילים</video:title><video:description>מה זה Gemini Notebook (לשעבר NotebookLM), איך פותחים מחברת, מוסיפים מקורות ושואלים על החומר.</video:description><video:content_loc>https://eshed-ai.co.il/video/notebook-1.mp4</video:content_loc><video:duration>130</video:duration><video:publication_date>2026-12-29</video:publication_date></video:video>
+    <video:video><video:thumbnail_loc>https://eshed-ai.co.il/video/notebook-2.jpg</video:thumbnail_loc><video:title>נוטבוק, שיעור 2: אינפוגרפיקה ומפת חשיבה</video:title><video:description>איך מכינים בנוטבוק אינפוגרפיקה ומפת חשיבה מתוך המקורות שלכם.</video:description><video:content_loc>https://eshed-ai.co.il/video/notebook-2.mp4</video:content_loc><video:duration>86</video:duration><video:publication_date>2026-12-29</video:publication_date></video:video>
+    <video:video><video:thumbnail_loc>https://eshed-ai.co.il/video/notebook-3.jpg</video:thumbnail_loc><video:title>נוטבוק, שיעור 3: כרטיסיות, מצגת ופודקאסט</video:title><video:description>איך מכינים בנוטבוק כרטיסיות למידה, מצגת ופודקאסט.</video:description><video:content_loc>https://eshed-ai.co.il/video/notebook-3.mp4</video:content_loc><video:duration>85</video:duration><video:publication_date>2026-12-29</video:publication_date></video:video>
+    <video:video><video:thumbnail_loc>https://eshed-ai.co.il/video/notebook-4.jpg</video:thumbnail_loc><video:title>נוטבוק, שיעור 4: משתפים ומתאימים לקהל שלכם</video:title><video:description>איך משתפים מחברת, משנים שפה ומתאימים את נוטבוק לקהל שלכם.</video:description><video:content_loc>https://eshed-ai.co.il/video/notebook-4.mp4</video:content_loc><video:duration>80</video:duration><video:publication_date>2026-12-29</video:publication_date></video:video></url>
+  <url><loc>https://eshed-ai.co.il/gems.html</loc><lastmod>2026-12-31</lastmod>
+    <video:video><video:thumbnail_loc>https://eshed-ai.co.il/video/skill.jpg</video:thumbnail_loc><video:title>סקיל ראשון בג&#x27;מיני</video:title><video:description>איך בונים סקיל בג&#x27;מיני למשימה שחוזרת על עצמה: כותבים פעם אחת, משתמשים תמיד.</video:description><video:content_loc>https://eshed-ai.co.il/video/skill.mp4</video:content_loc><video:duration>89</video:duration><video:publication_date>2026-12-29</video:publication_date></video:video></url>
+  <url><loc>https://eshed-ai.co.il/wordwall.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://eshed-ai.co.il/padlet.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://eshed-ai.co.il/canva.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://eshed-ai.co.il/shortcut.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://eshed-ai.co.il/about.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://eshed-ai.co.il/contact.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://eshed-ai.co.il/accessibility.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://eshed-ai.co.il/privacy-policy.html</loc><lastmod>2026-12-31</lastmod></url>
 </urlset>
